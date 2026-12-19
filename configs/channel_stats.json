@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T00:15:49.142213",
+  "timestamp": "2026-12-19T05:58:17.988369",
   "channels": [
     {
       "url": "https://t.me/s/prrofile_purple",
@@ -8,25 +8,25 @@
         "total_configs": 18,
         "valid_configs": 8,
         "unique_configs": 8,
-        "avg_response_time": 0.53,
+        "avg_response_time": 0.89,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 85.31,
-        "last_success": "2026-12-19T00:15:36.799917"
+        "overall_score": 84.78,
+        "last_success": "2026-12-19T05:58:04.709853"
       }
     },
     {
       "url": "https://t.me/s/v2ray_free_conf",
       "enabled": true,
       "metrics": {
-        "total_configs": 19,
-        "valid_configs": 9,
-        "unique_configs": 9,
-        "avg_response_time": 0.42,
+        "total_configs": 20,
+        "valid_configs": 10,
+        "unique_configs": 10,
+        "avg_response_time": 0.66,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 86.22,
-        "last_success": "2026-12-19T00:15:37.323860"
+        "overall_score": 86.52,
+        "last_success": "2026-12-19T05:58:05.382750"
       }
     },
     {
@@ -50,11 +50,11 @@
         "total_configs": 17,
         "valid_configs": 15,
         "unique_configs": 15,
-        "avg_response_time": 0.42,
+        "avg_response_time": 0.62,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 96.44,
-        "last_success": "2026-12-19T00:15:49.140758"
+        "overall_score": 96.14,
+        "last_success": "2026-12-19T05:58:17.987231"
       }
     }
   ]
