@@ -1,6 +1,6 @@
 # 🌟 Proxy Channel Performance Dashboard 🌟
 
-_Last Updated: 2026-12-26T21:34:50.616802_
+_Last Updated: 2026-12-27T01:15:58.690108_
 
 ---
 
@@ -17,9 +17,9 @@ _Last Updated: 2026-12-26T21:34:50.616802_
 | Metric                | Value       |
 |-----------------------|-------------|
 | **Active Channels**   | 3 / 4       |
-| **Total Valid Configs** | 37          |
+| **Total Valid Configs** | 36          |
 | **Average Success Rate** | 75.0%      |
-| **Average Response Time** | 0.26s       |
+| **Average Response Time** | 0.40s       |
 
 ---
 
@@ -27,9 +27,9 @@ _Last Updated: 2026-12-26T21:34:50.616802_
 
 | Channel          | Status     | Score  | Success Rate | Response Time | Valid/Total | Last Success               |
 |------------------|------------|--------|--------------|---------------|-------------|----------------------------|
-| **freewireguard**  | ✅ Active  | 96.6%  | 100.0% | 0.31s         | 15/17       | 2026-12-26T21:34:50.615654 |
-| **prrofile_purple**  | ✅ Active  | 89.4%  | 100.0% | 0.42s         | 12/20       | 2026-12-26T21:34:38.867808 |
-| **v2ray_free_conf**  | ✅ Active  | 87.7%  | 100.0% | 0.31s         | 10/19       | 2026-12-26T21:34:39.244247 |
+| **freewireguard**  | ✅ Active  | 96.4%  | 100.0% | 0.44s         | 15/17       | 2026-12-27T01:15:58.688716 |
+| **prrofile_purple**  | ✅ Active  | 88.9%  | 100.0% | 0.73s         | 12/20       | 2026-12-27T01:15:46.344895 |
+| **v2ray_free_conf**  | ✅ Active  | 85.6%  | 100.0% | 0.43s         | 9/20       | 2026-12-27T01:15:46.788502 |
 | **PrivateVPNs**  | ❌ Inactive  | 15.0%  | 0.0% | 0.00s         | 0/42       | None |
 
 ---
