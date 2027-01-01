@@ -1,13 +1,13 @@
 {
-  "timestamp": "2027-01-01T16:29:52.986022",
+  "timestamp": "2027-01-01T22:36:18.234591",
   "channels": [
     {
       "url": "https://t.me/s/prrofile_purple",
       "enabled": true,
       "metrics": {
-        "total_configs": 36,
-        "valid_configs": 9,
-        "unique_configs": 3,
+        "total_configs": 48,
+        "valid_configs": 12,
+        "unique_configs": 4,
         "avg_response_time": 0,
         "success_count": 0,
         "fail_count": 0,
@@ -22,18 +22,18 @@
         "total_configs": 18,
         "valid_configs": 11,
         "unique_configs": 11,
-        "avg_response_time": 0.58,
+        "avg_response_time": 0.49,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 89.41,
-        "last_success": "2027-01-01T16:29:40.448356"
+        "overall_score": 89.55,
+        "last_success": "2027-01-01T22:36:06.177332"
       }
     },
     {
       "url": "https://t.me/s/PrivateVPNs",
       "enabled": false,
       "metrics": {
-        "total_configs": 48,
+        "total_configs": 42,
         "valid_configs": 0,
         "unique_configs": 0,
         "avg_response_time": 0,
@@ -50,11 +50,11 @@
         "total_configs": 18,
         "valid_configs": 16,
         "unique_configs": 15,
-        "avg_response_time": 0.59,
+        "avg_response_time": 0.48,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 94.78,
-        "last_success": "2027-01-01T16:29:52.984762"
+        "overall_score": 94.94,
+        "last_success": "2027-01-01T22:36:18.233920"
       }
     }
   ]
