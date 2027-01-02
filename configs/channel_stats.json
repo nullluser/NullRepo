@@ -1,18 +1,18 @@
 {
-  "timestamp": "2027-01-02T03:09:57.346793",
+  "timestamp": "2027-01-02T11:10:44.075325",
   "channels": [
     {
       "url": "https://t.me/s/prrofile_purple",
       "enabled": true,
       "metrics": {
-        "total_configs": 50,
-        "valid_configs": 22,
-        "unique_configs": 20,
-        "avg_response_time": 0.5,
+        "total_configs": 49,
+        "valid_configs": 20,
+        "unique_configs": 18,
+        "avg_response_time": 0.45,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 82.98,
-        "last_success": "2027-01-02T03:09:45.200463"
+        "overall_score": 82.03,
+        "last_success": "2027-01-02T11:10:31.969285"
       }
     },
     {
@@ -20,13 +20,13 @@
       "enabled": true,
       "metrics": {
         "total_configs": 20,
-        "valid_configs": 14,
-        "unique_configs": 14,
+        "valid_configs": 8,
+        "unique_configs": 8,
         "avg_response_time": 0.37,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 91.94,
-        "last_success": "2027-01-02T03:09:45.590126"
+        "overall_score": 84.45,
+        "last_success": "2027-01-02T11:10:32.360133"
       }
     },
     {
@@ -54,7 +54,7 @@
         "success_count": 1,
         "fail_count": 0,
         "overall_score": 97.87,
-        "last_success": "2027-01-02T03:09:57.345451"
+        "last_success": "2027-01-02T11:10:44.073819"
       }
     }
   ]
